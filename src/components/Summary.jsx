@@ -26,7 +26,7 @@ export default function Summary({ userAnswer }) {
         </p>
         <p>
           <span className="number">{correctAnswerShare}%</span>
-          <span className="text">Answered Correcty </span>
+          <span className="text">Answered Correctly </span>
         </p>
         <p>
           <span className="number">{wrongAnswerShare}%</span>
