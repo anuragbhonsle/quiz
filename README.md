@@ -32,3 +32,5 @@ cd Quiz
 npm install
 npm run dev
 ```
+
+##  ⭐ Star the repo if you found it helpful — really appreciated!
